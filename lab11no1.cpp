@@ -13,16 +13,17 @@ int main() {
 
 void addRecord(char *addName, int addAge) {
 	FILE *fptr;
-	fptr = fopen("first.txt","r");
+	fptr = fopen(".\\lab11\\no1\\first.txt","r");
 	if (fptr != NULL) {
-		fptr = fopen("first.txt","a");
+		fptr = fopen(".\\lab11\\no1\\first.txt","a");
 		fprintf(fptr,"%s \t %d \n",addName,addAge);
 		fclose(fptr);
 	}
 	else {
-		fptr = fopen("first.txt","w");
+		fptr = fopen(".\\lab11\\no1\\first.txt","w");
 		fprintf(fptr,"%s \t %d \n",addName,addAge);
 		fclose(fptr);
 	}
 }
+
 
