@@ -1,6 +1,6 @@
 #include <stdio.h>
 #include <stdlib.h>
-
+#include <direct.h>
 void addRecord(char *addName, int addAge);
 
 int main() {
@@ -12,6 +12,8 @@ int main() {
 }
 
 void addRecord(char *addName, int addAge) {
+	_mkdir(".\\lab11");
+    _mkdir(".\\lab11\\no1");
 	FILE *fptr;
 	fptr = fopen(".\\lab11\\no1\\first.txt","r");
 	if (fptr != NULL) {
@@ -25,5 +27,6 @@ void addRecord(char *addName, int addAge) {
 		fclose(fptr);
 	}
 }
+
 
 
